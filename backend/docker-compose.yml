@@ -1,3 +1,9 @@
+# Explicit project name so this stack never collides with a sibling project
+# that also lives in a `backend/` directory (Compose otherwise derives the
+# project name from the directory and would adopt/recreate the other's
+# containers and volumes).
+name: scaffold
+
 services:
   backend:
     build:
