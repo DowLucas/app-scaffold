@@ -1,0 +1,25 @@
+.claude/
+.gstack/
+.worktrees/
+
+# OS / editor
+.DS_Store
+*.swp
+
+# Node / Expo (app/)
+node_modules/
+.expo/
+dist/
+web-build/
+expo-env.d.ts
+*.tsbuildinfo
+
+# Local secret overrides — never commit
+**/.env.local
+**/.env.*.local
+
+# Build artifacts / secrets
+*.aab
+credentials*
+*.jks
+google-play-service-account.json
